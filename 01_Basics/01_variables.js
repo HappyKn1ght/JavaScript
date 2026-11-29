@@ -1,4 +1,5 @@
-console.log("Hello World");
+/* eslint-disable */
+
 const accountId = 144553
 let accountEmail = "hitesh@google.com"
 var accountPassword = "12345"
