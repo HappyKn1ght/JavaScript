@@ -8,10 +8,10 @@ console.log(3
     +
      3) // code readability should be high
 
-console.log("Hitesh")
+console.log("Happy")
 
 
-let name = "hitesh"
+let userName = "Happy"
 let age = 18
 let isLoggedIn = false
 let state;
@@ -29,3 +29,7 @@ let state;
 
 console.log(typeof undefined); // undefined
 console.log(typeof null); // object
+console.log(typeof state); 
+console.log(`The type of userName is: ${typeof userName}`); //Template Literals
+console.log(typeof age);
+console.log(typeof isLoggedIn);
