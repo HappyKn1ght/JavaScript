@@ -1,97 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cart Quantity</title>
-</head>
-<body>
-    <button onclick="
-        console.log(`Cart Quantity: ${cartQuantity}`)
-        ">
-        Show Quantity
+  </head>
+  <body>
+    <button onclick="console.log(`Cart Quantity: ${cartQuantity}`)">
+      Show Quantity
     </button>
 
-    <button onclick="
-    
-        if (cartQuantity + 1 > 10){
-            alert('The cart is full');
-        }
-        else{
-            cartQuantity += 1
-            console.log(`Cart Quantity: ${cartQuantity}`)
-        }
-
-        ">
-        Add to Cart
-    </button>
-
-    <button onclick="
-        if (cartQuantity + 2 > 10){
-            alert('The cart is full');
-        }
-        else{
-            cartQuantity += 2;
-            console.log(`Cart Quantity: ${cartQuantity}`);
-        }
-        ">
-        +2
-    </button>
-
-    <button onclick="
-        if (cartQuantity + 3 > 10) {
-            alert('The cart is full');
+    <button
+      onclick="
+        if (cartQuantity + 1 > 10) {
+          alert('The cart is full');
         } else {
-            cartQuantity += 3;
-            console.log(`Cart Quantity: ${cartQuantity}`);
+          cartQuantity += 1;
+          console.log(`Cart Quantity: ${cartQuantity}`);
         }
-        ">
-        +3
+      "
+    >
+      Add to Cart
     </button>
 
-    <button onclick="
-        cartQuantity = 0
-        console.log(`Cart was reset\nCart Quantity: ${cartQuantity}`)
-        ">
-        Reset
+    <button
+      onclick="
+        if (cartQuantity + 2 > 10) {
+          alert('The cart is full');
+        } else {
+          cartQuantity += 2;
+          console.log(`Cart Quantity: ${cartQuantity}`);
+        }
+      "
+    >
+      +2
+    </button>
+
+    <button
+      onclick="
+        if (cartQuantity + 3 > 10) {
+          alert('The cart is full');
+        } else {
+          cartQuantity += 3;
+          console.log(`Cart Quantity: ${cartQuantity}`);
+        }
+      "
+    >
+      +3
+    </button>
+
+    <button
+      onclick="
+        cartQuantity = 0;
+        console.log(`Cart was reset\nCart Quantity: ${cartQuantity}`);
+      "
+    >
+      Reset
     </button>
     <p>
-        <button onclick="
-        if(cartQuantity - 1 <0){
-            alert('Not enough items in the cart')
-        } else {
+      <button
+        onclick="
+          if (cartQuantity - 1 < 0) {
+            alert('Not enough items in the cart');
+          } else {
             cartQuantity -= 1;
-            console.log(`Cart Quantity: ${cartQuantity}`)
-        }
-        ">Remove from Cart</button>
+            console.log(`Cart Quantity: ${cartQuantity}`);
+          }
+        "
+      >
+        Remove from Cart
+      </button>
 
-        <button onclick="
-        if(cartQuantity - 2 <0){
-            alert(`Not enough items in the cart`)
-        }
-        else {
-            cartQuantity -= 2
-            console.log(`Cart Quantity: ${cartQuantity}`)
-        }
-        
-        ">-2</button>
+      <button
+        onclick="
+          if (cartQuantity - 2 < 0) {
+            alert(`Not enough items in the cart`);
+          } else {
+            cartQuantity -= 2;
+            console.log(`Cart Quantity: ${cartQuantity}`);
+          }
+        "
+      >
+        -2
+      </button>
 
-        <button onclick="
-        
-        if(cartQuantity -3 <0){
-            alert(`Not enough items in the cart`)
-        }
-        else {
-            cartQuantity -= 3
-            console.log(`Cart Quantity: ${cartQuantity}`)
-        }
-
-        ">-3</button>
+      <button
+        onclick="
+          if (cartQuantity - 3 < 0) {
+            alert(`Not enough items in the cart`);
+          } else {
+            cartQuantity -= 3;
+            console.log(`Cart Quantity: ${cartQuantity}`);
+          }
+        "
+      >
+        -3
+      </button>
     </p>
     <script>
-        let cartQuantity = 0
-        
+      let cartQuantity = 0;
     </script>
-    
-</body>
+  </body>
 </html>
