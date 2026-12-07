@@ -10,14 +10,22 @@
     <button onclick="playGame('rock')">Rock</button>
     <button onclick="playGame('paper')">Paper</button>
     <button onclick="playGame('scissors')">Scissors</button>
+    <button onclick="resetScore()">Reset Score</button>
     <script>
-
-      const score = {
+      let score = {
         wins: 0,
         losses: 0,
-        ties: 0
-      }
+        ties: 0,
+      };
 
+      function resetScore() {
+        score = {
+          wins: 0,
+          losses: 0,
+          ties: 0,
+        };
+        alert("Score reset");
+      }
       function computerMoveFunc() {
         const randomNumber = Math.random();
         let computerMove = "";
@@ -36,16 +44,19 @@
 
         let result = "";
 
-        if (playerMove === computerMove)
-
-        if (result === 'You win.'){
-          score.wins += 1
-        }
-        else if (result === 'You lose.'){
-          score.losses += 1
-        }
-        else if (result === 'Tie.') {
-          score.ties += 1
+        if (playerMove === computerMove) {
+          result = "Tie.";
+          score.ties += 1;
+        } else if (
+          (playerMove === "rock" && computerMove === "scissors") ||
+          (playerMove === "paper" && computerMove === "rock") ||
+          (playerMove === "scissors" && computerMove === "paper")
+        ) {
+          result = "You win.";
+          score.wins += 1;
+        } else {
+          result = "You lose.";
+          score.losses += 1;
         }
 
         alert(
