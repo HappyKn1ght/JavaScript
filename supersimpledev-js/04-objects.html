@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Objects</title>
+  </head>
+  <body>
+    <script>
+      const product = {
+        name: "Computer",
+        model: "PCX991",
+        price: 10000,
+      };
+      console.log(product);
+      console.log(typeof product);
+      console.log(product.model);
+
+      console.log(product.status); // undefined
+      product.status = "in the stock";
+      console.log(product.status); //now it will show the status
+
+      delete product.status;
+      console.log(product);
+    </script>
+  </body>
+</html>
