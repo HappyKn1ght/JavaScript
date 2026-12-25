@@ -59,3 +59,23 @@ const users = [
 
 console.log(users[1]);
 console.log(users[1].email);
+
+//object de-structre
+const user = {
+  userId: "webDevUser121",
+  userEmail: "happykn1ght@gmail.com",
+  userLoggedIn: false,
+};
+
+// Without destructuring:
+// const userId = user.userId;
+// const userEmail = user.userEmail;
+
+// With destructuring:
+const { userId, userEmail: email } = user;
+
+console.log(userId); // "webDevUser121"
+console.log(email); // "happykn1ght@gmail.com"
+
+// const { webDevPlaygroundUser: wdpUser } = webDevPlayground;
+// console.log(wdpUser.userEmail);
