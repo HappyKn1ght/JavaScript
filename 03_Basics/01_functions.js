@@ -45,3 +45,17 @@ function returnSecondValue(getArray) {
 // console.log(returnSecondValue(array));
 
 // console.log(returnSecondValue([200, 400, 500]));
+
+// Classic declaration can be overwritten silently:
+function calculateTotal() {
+  return 100;
+}
+function calculateTotal() {
+  return 0;
+} // Overwrote the first one!
+
+// Function expression with `const` protects it:
+const calculateTotal = function () {
+  return 100;
+};
+// const calculateTotal = function () { return 0; }; // SyntaxError! JavaScript stops you immediately.
