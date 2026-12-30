@@ -1,3 +1,24 @@
+/*
+ * ============================================================================
+ * THE ONLY 6 FALSY VALUES IN JAVASCRIPT (Memorize These!)
+ * ============================================================================
+ * Every single value in JavaScript is Truthy, EXCEPT these 6 Falsy values:
+ *
+ * 1. false      -> Boolean false
+ * 2. 0          -> Number zero (also includes -0 and BigInt zero 0n)
+ * 3. ""         -> Empty string (Note: " " with a space inside is Truthy!)
+ * 4. null       -> Intentional absence of any value
+ * 5. undefined  -> Uninitialized / missing value
+ * 6. NaN        -> Not a Number
+ *
+ * TRICKY TRUTHY VALUES (Everything else is Truthy!):
+ * - Empty arrays: []
+ * - Empty objects: {}
+ * - Non-empty strings: "0", "false", " " (whitespace)
+ * - Negative numbers: -1, -42
+ * ============================================================================
+ */
+
 const userEmail = [];
 
 if (userEmail) {
@@ -5,13 +26,6 @@ if (userEmail) {
 } else {
   console.log("Don't have user email");
 }
-
-// falsy values
-
-// false, 0, -0, BigInt 0n, "", null, undefined, NaN
-
-//truthy values
-// "0", 'false', " ", [], {}, function(){}
 
 // if (userEmail.length === 0) {
 //     console.log("Array is empty");
