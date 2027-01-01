@@ -28,3 +28,5 @@ const simulateRetry = (initialDelay, maxThreshold) => {
   return checksCount;
 };
 console.log(simulateRetry(100, 500));
+console.log(simulateRetry(600, 500));
+console.log(simulateRetry(250, 500));
